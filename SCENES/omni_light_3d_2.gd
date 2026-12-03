@@ -1,7 +1,7 @@
 extends OmniLight3D
 
 @export var min_energy: float = 0
-@export var max_energy: float = 2.0
+@export var max_energy: float = 1.0
 
 func _ready():flicker()
 

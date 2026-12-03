@@ -23,6 +23,19 @@ shape = SubResource("CapsuleShape3D_85nbx")
 [node name="Camera3D" type="Camera3D" parent="Head" unique_id=1148941375]
 transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 0, 0.6618136, 0)
 
+[node name="Marker3D" type="Marker3D" parent="Head/Camera3D" unique_id=144052752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11084604, -1.8124847)
+
+[node name="RayCast3D" type="RayCast3D" parent="Head/Camera3D" unique_id=1100289481]
+target_position = Vector3(0, 0, -2)
+
+[node name="InteractPrompt" type="Label3D" parent="Head/Camera3D" unique_id=1402158306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.698094, -1.5972669)
+visible = false
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(1, 1, 1, 1)
+text = "E - PICK UP BOOK"
+
 [node name="Torch_light" type="SpotLight3D" parent="Head" unique_id=717296974]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.697937, 0.20803857, -0.81281936)
 light_energy = 13.381
@@ -39,3 +52,21 @@ transform = Transform3D(1, 0, 0, 0, -0.022861846, 0.99973863, 0, -0.99973863, -0
 spot_range = 1.1125102
 spot_attenuation = 0.21
 spot_angle = 18.359253
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=900960438]
+
+[node name="Crosshair" type="Label" parent="CanvasLayer" unique_id=650948138]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "+"
+horizontal_alignment = 1
+vertical_alignment = 1
