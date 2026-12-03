@@ -31,7 +31,6 @@ size = Vector3(1.2930908, 2.758789, 1.4667969)
 freeze = true
 
 [node name="BookModel" type="Node3D" parent="." unique_id=198023884]
-visible = false
 
 [node name="CSGBox3D5" type="CSGBox3D" parent="BookModel" unique_id=1462982824]
 transform = Transform3D(0.4966104, -0.8679735, 0, 0.8679735, 0.4966104, 0, 0, 0, 1, -0.010958238, 2.0678875, -0.004081726)
@@ -387,8 +386,8 @@ sides = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.187561, -0.05609131)
 shape = SubResource("BoxShape3D_ffq1l")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1684803830]
+[node name="InteractArea" type="Area3D" parent="." unique_id=1684803830]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2006734356]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea" unique_id=2006734356]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0015258789, 1.2397461, -0.061523438)
 shape = SubResource("BoxShape3D_iwlwe")

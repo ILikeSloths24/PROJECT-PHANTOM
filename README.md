@@ -1,3 +1,13 @@
+My read me - PROJECT PHANTOM
+
+You wake up in Ashcroft library - where a private company is using the narrative interface to allow us to travel between real life and fictional worlds.
+So far i have made the lobby, character and book pickup/drop
+
+NOT DONE -
+Each book will take you to a world that is a different game genre (shooter,puzzle,adventure etc.)
+The margin is a space between real life and the fictional worlds where nothing exists but "The eighth book always breaks" 
+
+
 <a id="readme-top"></a>
 
 <!-- SHIELDS -->
