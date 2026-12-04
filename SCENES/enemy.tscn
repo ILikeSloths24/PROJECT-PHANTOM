@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cvfadi60vbjc3"]
+
+[ext_resource type="Script" uid="uid://crut1hboc60h7" path="res://character_body_3d.gd" id="1_ne0yb"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_n00gh"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_gld7a"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ne0yb"]
+radius = 0.83447266
+height = 2.730957
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=983604348]
+collision_layer = 2
+script = ExtResource("1_ne0yb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1823664]
+shape = SubResource("CapsuleShape3D_n00gh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=810480232]
+mesh = SubResource("CapsuleMesh_gld7a")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=926880557]
+
+[node name="AttackArea" type="Area3D" parent="." unique_id=1642282872]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AttackArea" unique_id=2040659620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.010009766, 0)
+shape = SubResource("CapsuleShape3D_ne0yb")
+
+[connection signal="body_entered" from="AttackArea" to="." method="_on_attack_area_body_entered"]

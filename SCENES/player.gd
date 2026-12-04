@@ -6,6 +6,7 @@ extends CharacterBody3D
 @onready var head: Node3D = $Head
 @onready var Torch_light: SpotLight3D = $Head/Torch_light
 @onready var interact_prompt: Label3D = $Head/Camera3D/InteractPrompt
+
 @export var mouse_sensitivity: float = 0.003
 
 const CROUCH_SPEED: float = 2
@@ -18,7 +19,7 @@ const CROUCH_HEIGHT: float = 0.2
 
 var current_speed: float = 0.0
 var held_object: RigidBody3D = null
-
+var spawn_position = Vector3(-11.955, 1.763, 2.549)
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -172,3 +173,7 @@ func update_held_object() -> void:
 		target_position = collision_point - direction * 0.3
 
 	held_object.global_position = target_position
+
+func respawn():
+	global_position = spawn_position
+	velocity = Vector3.ZERO
