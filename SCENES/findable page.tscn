@@ -1,0 +1,478 @@
+[gd_scene format=3 uid="uid://bwosyuoywa0kt"]
+
+[ext_resource type="Script" uid="uid://84ccjdmwctif" path="res://SCENES/mesh_instance_3d.gd" id="1_elbmf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qteoi"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kn4qp"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(1, 1, 0.3254902, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_nt4sp"]
+
+[node name="Node3D" type="Node3D" unique_id=1031398962]
+
+[node name="BookModel" type="Node3D" parent="." unique_id=650138102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.4070999, 0.19049072, -1.2786709, 0)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="BookModel" unique_id=87430403]
+transform = Transform3D(0.86021733, 0.50992745, 0, -0.50992745, 0.86021733, 0, 0, 0, 1, -0.04132013, 2.0911884, -0.005009666)
+size = Vector3(0.010498047, 0.73934937, 0.9499512)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="BookModel" unique_id=1483694320]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, -0.4011436)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06970215)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="BookModel" unique_id=1091080125]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, -0.32326925)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="BookModel" unique_id=609682850]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, -0.23042761)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.068115234)
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="BookModel" unique_id=1326581895]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, -0.1332463)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.0925293)
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="BookModel" unique_id=1286842803]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, 0.0060828626)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.08227539)
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="BookModel" unique_id=563524065]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, 0.089947134)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="BookModel" unique_id=887265857]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, 0.1982232)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.10620117)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="BookModel" unique_id=2113355529]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, 0.2994044)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="BookModel" unique_id=773510309]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.081959695, 2.322343, 0.39020208)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.08117676)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="BookModel" unique_id=216311418]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, -0.4132896)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="BookModel" unique_id=1313834986]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, -0.34121358)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.08129883)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="BookModel" unique_id=1610733174]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, -0.25386512)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06958008)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="BookModel" unique_id=32398750]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, -0.11597335)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.1270752)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="BookModel" unique_id=456298672]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, 0.05539255)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.11401367)
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="BookModel" unique_id=1485938254]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, 0.15512596)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="BookModel" unique_id=95386511]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, 0.23643854)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.064819336)
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="BookModel" unique_id=713789990]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, 0.2994044)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="BookModel" unique_id=860562034]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.08096185, 2.0366626, 0.38379338)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.10107422)
+
+[node name="CSGBox3D43" type="CSGBox3D" parent="BookModel" unique_id=1450986278]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, -0.4132896)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D44" type="CSGBox3D" parent="BookModel" unique_id=1009867247]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, -0.32326925)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D45" type="CSGBox3D" parent="BookModel" unique_id=1727888435]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, -0.20973669)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.10949707)
+
+[node name="CSGBox3D46" type="CSGBox3D" parent="BookModel" unique_id=1095818901]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, -0.08678209)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07104492)
+
+[node name="CSGBox3D47" type="CSGBox3D" parent="BookModel" unique_id=441925321]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, 0.02451548)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D48" type="CSGBox3D" parent="BookModel" unique_id=1050834041]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, 0.089947134)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D49" type="CSGBox3D" parent="BookModel" unique_id=1020273603]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, 0.1904107)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.12182617)
+
+[node name="CSGBox3D50" type="CSGBox3D" parent="BookModel" unique_id=1639173091]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, 0.32833508)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.103271484)
+
+[node name="CSGBox3D51" type="CSGBox3D" parent="BookModel" unique_id=1932061317]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.16163155, 1.8981504, 0.42319313)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D52" type="CSGBox3D" parent="BookModel" unique_id=663114909]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, -0.4132896)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D53" type="CSGBox3D" parent="BookModel" unique_id=1748649346]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, -0.32423878)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07543945)
+
+[node name="CSGBox3D54" type="CSGBox3D" parent="BookModel" unique_id=2016665297]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, -0.24178015)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D55" type="CSGBox3D" parent="BookModel" unique_id=45611729]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, -0.11789596)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.12322998)
+
+[node name="CSGBox3D56" type="CSGBox3D" parent="BookModel" unique_id=1037136254]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, 0.02451548)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D57" type="CSGBox3D" parent="BookModel" unique_id=1676515076]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, 0.12839928)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.12231445)
+
+[node name="CSGBox3D58" type="CSGBox3D" parent="BookModel" unique_id=1570475305]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D59" type="CSGBox3D" parent="BookModel" unique_id=1132273310]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, 0.2994044)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D60" type="CSGBox3D" parent="BookModel" unique_id=2013543253]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.12359825, 1.9662464, 0.39654973)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09387207)
+
+[node name="CSGBox3D61" type="CSGBox3D" parent="BookModel" unique_id=774805335]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, -0.4132896)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D62" type="CSGBox3D" parent="BookModel" unique_id=1871505407]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, -0.29806173)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.095825195)
+
+[node name="CSGBox3D63" type="CSGBox3D" parent="BookModel" unique_id=1473554796]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, -0.1783806)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09790039)
+
+[node name="CSGBox3D64" type="CSGBox3D" parent="BookModel" unique_id=1586347673]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, -0.0844733)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D65" type="CSGBox3D" parent="BookModel" unique_id=1932946035]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, 0.012430519)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06958008)
+
+[node name="CSGBox3D66" type="CSGBox3D" parent="BookModel" unique_id=1540338837]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, 0.089947134)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D67" type="CSGBox3D" parent="BookModel" unique_id=2031457445]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, 0.20098403)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09887695)
+
+[node name="CSGBox3D68" type="CSGBox3D" parent="BookModel" unique_id=1233959516]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, 0.2994044)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D69" type="CSGBox3D" parent="BookModel" unique_id=528674456]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.20794716, 1.8332536, 0.39831975)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09741211)
+
+[node name="CSGBox3D25" type="CSGBox3D" parent="BookModel" unique_id=225815055]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, -0.4132896)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D26" type="CSGBox3D" parent="BookModel" unique_id=1999212973]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1.4602668, -0.031291977, 2.1213236, -0.31403536)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D27" type="CSGBox3D" parent="BookModel" unique_id=856953356]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1.4602668, -0.031291977, 2.1213236, -0.19503954)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D28" type="CSGBox3D" parent="BookModel" unique_id=1198800158]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, -0.077919744)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07348633)
+
+[node name="CSGBox3D29" type="CSGBox3D" parent="BookModel" unique_id=1866807303]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, 0.02451548)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D30" type="CSGBox3D" parent="BookModel" unique_id=1735330362]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, 0.107342154)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080200195)
+
+[node name="CSGBox3D31" type="CSGBox3D" parent="BookModel" unique_id=856282189]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D32" type="CSGBox3D" parent="BookModel" unique_id=1619205164]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, 0.31686047)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080322266)
+
+[node name="CSGBox3D33" type="CSGBox3D" parent="BookModel" unique_id=387331902]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, -0.031291977, 2.1213236, 0.40563723)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D34" type="CSGBox3D" parent="BookModel" unique_id=529463168]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, -0.3997398)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072509766)
+
+[node name="CSGBox3D35" type="CSGBox3D" parent="BookModel" unique_id=504367105]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, -0.31264913)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06665039)
+
+[node name="CSGBox3D36" type="CSGBox3D" parent="BookModel" unique_id=1522278297]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, -0.19624354)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072021484)
+
+[node name="CSGBox3D37" type="CSGBox3D" parent="BookModel" unique_id=561330604]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, -0.09833654)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07067871)
+
+[node name="CSGBox3D38" type="CSGBox3D" parent="BookModel" unique_id=1107859501]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, 0.02451548)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D39" type="CSGBox3D" parent="BookModel" unique_id=1702983999]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, 0.112286)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09008789)
+
+[node name="CSGBox3D40" type="CSGBox3D" parent="BookModel" unique_id=559503615]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D41" type="CSGBox3D" parent="BookModel" unique_id=443867110]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, 0.31679943)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080200195)
+
+[node name="CSGBox3D42" type="CSGBox3D" parent="BookModel" unique_id=1188930880]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.031488195, 2.2368019, 0.41542193)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07446289)
+
+[node name="CSGBox3D70" type="CSGBox3D" parent="BookModel" unique_id=1828884996]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, -0.39973974)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072509766)
+
+[node name="CSGBox3D71" type="CSGBox3D" parent="BookModel" unique_id=19510091]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, -0.31264913)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06665039)
+
+[node name="CSGBox3D72" type="CSGBox3D" parent="BookModel" unique_id=1536443309]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, -0.19624354)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072021484)
+
+[node name="CSGBox3D73" type="CSGBox3D" parent="BookModel" unique_id=1129549436]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, -0.09833654)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07067871)
+
+[node name="CSGBox3D74" type="CSGBox3D" parent="BookModel" unique_id=1810177670]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, 0.024515476)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D75" type="CSGBox3D" parent="BookModel" unique_id=1436816675]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, 0.112286)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09008789)
+
+[node name="CSGBox3D76" type="CSGBox3D" parent="BookModel" unique_id=1566096526]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D77" type="CSGBox3D" parent="BookModel" unique_id=130033996]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, 0.31679937)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080200195)
+
+[node name="CSGBox3D78" type="CSGBox3D" parent="BookModel" unique_id=1664128532]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.0024609119, 2.1764584, 0.41542187)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07446289)
+
+[node name="CSGBox3D79" type="CSGBox3D" parent="BookModel" unique_id=1445529826]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, -0.39973974)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072509766)
+
+[node name="CSGBox3D80" type="CSGBox3D" parent="BookModel" unique_id=682711694]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, -0.31264913)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06665039)
+
+[node name="CSGBox3D81" type="CSGBox3D" parent="BookModel" unique_id=428250219]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, -0.19624354)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072021484)
+
+[node name="CSGBox3D82" type="CSGBox3D" parent="BookModel" unique_id=1238501416]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, -0.09833654)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07067871)
+
+[node name="CSGBox3D83" type="CSGBox3D" parent="BookModel" unique_id=1947552289]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, 0.024515476)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D84" type="CSGBox3D" parent="BookModel" unique_id=1006616491]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, 0.112286)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09008789)
+
+[node name="CSGBox3D85" type="CSGBox3D" parent="BookModel" unique_id=1110066963]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D86" type="CSGBox3D" parent="BookModel" unique_id=862913170]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, 0.31679937)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080200195)
+
+[node name="CSGBox3D87" type="CSGBox3D" parent="BookModel" unique_id=216268365]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.12430996, 2.3824434, 0.41542187)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07446289)
+
+[node name="CSGBox3D88" type="CSGBox3D" parent="BookModel" unique_id=554661041]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, -0.39973974)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072509766)
+
+[node name="CSGBox3D89" type="CSGBox3D" parent="BookModel" unique_id=338865560]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, -0.31264913)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.06665039)
+
+[node name="CSGBox3D90" type="CSGBox3D" parent="BookModel" unique_id=158806192]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, -0.19624354)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.072021484)
+
+[node name="CSGBox3D91" type="CSGBox3D" parent="BookModel" unique_id=264924781]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, -0.09833654)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07067871)
+
+[node name="CSGBox3D92" type="CSGBox3D" parent="BookModel" unique_id=2048548841]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, 0.024515476)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D93" type="CSGBox3D" parent="BookModel" unique_id=1917720609]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, 0.112286)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.09008789)
+
+[node name="CSGBox3D94" type="CSGBox3D" parent="BookModel" unique_id=1316755481]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, 0.22861871)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.045410156)
+
+[node name="CSGBox3D95" type="CSGBox3D" parent="BookModel" unique_id=1922000732]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, 0.31679937)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.080200195)
+
+[node name="CSGBox3D96" type="CSGBox3D" parent="BookModel" unique_id=846134481]
+transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 0, 1, 0.060877323, 2.2807016, 0.41542187)
+material_override = SubResource("StandardMaterial3D_qteoi")
+size = Vector3(0.011230469, 0.029785156, 0.07446289)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="BookModel" unique_id=1421078074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.5, 0, 2.060133, 0)
+material_override = SubResource("StandardMaterial3D_kn4qp")
+mesh = SubResource("SphereMesh_nt4sp")
+script = ExtResource("1_elbmf")

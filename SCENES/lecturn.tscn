@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://fc3v3of7gmig"]
 
+[ext_resource type="Script" uid="uid://7k6gs42k2tw8" path="res://SCENES/lecturn.gd" id="1_iwlwe"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iwlwe"]
 albedo_color = Color(0.97843677, 0, 0.19944474, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjkg1"]
 albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iwlwe"]
+size = Vector3(4.4145813, 2.758789, 4.527954)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4xowi"]
 albedo_color = Color(0.83137256, 0.627451, 0.3137255, 1)
@@ -24,11 +29,8 @@ albedo_color = Color(0.83137256, 0.627451, 0.3137255, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_ffq1l"]
 size = Vector3(1, 2.6173096, 1.2989502)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_iwlwe"]
-size = Vector3(1.2930908, 2.758789, 1.4667969)
-
-[node name="Lecturn" type="RigidBody3D" unique_id=1426195227 groups=["lecturn"]]
-freeze = true
+[node name="Lecturn" type="Node3D" unique_id=1379718425 groups=["lecturn"]]
+script = ExtResource("1_iwlwe")
 
 [node name="BookModel" type="Node3D" parent="." unique_id=198023884]
 
@@ -356,28 +358,39 @@ transform = Transform3D(0.8439911, 0.53635716, 0, -0.53635716, 0.8439911, 0, 0, 
 material_override = SubResource("StandardMaterial3D_gjkg1")
 size = Vector3(0.011230469, 0.029785156, 0.07446289)
 
+[node name="InteractionArea" type="Area3D" parent="." unique_id=1684803830]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea" unique_id=2006734356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2146759, 1.2397461, -0.08905029)
+shape = SubResource("BoxShape3D_iwlwe")
+
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=312761242]
 material_override = SubResource("StandardMaterial3D_4xowi")
+use_collision = true
 size = Vector3(1, 0.2, 1)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=94190855]
 transform = Transform3D(0.4966104, -0.8679735, 0, 0.8679735, 0.4966104, 0, 0, 0, 1, 0.045893073, 2.0363133, 0.00015258789)
 material_override = SubResource("StandardMaterial3D_ffq1l")
+use_collision = true
 size = Vector3(1, 0.058984376, 1.3295288)
 
 [node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=41310770]
 transform = Transform3D(-0.7649888, -0.6440435, 0, 0.6440435, -0.7649888, 0, 0, 0, 1, -0.22764143, 1.6582243, 0.00015258789)
 material_override = SubResource("StandardMaterial3D_ypxs0")
+use_collision = true
 size = Vector3(0.15454102, 0.058984376, 1.3295288)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1432726658]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8024829, 0)
 material_override = SubResource("StandardMaterial3D_ujj5j")
+use_collision = true
 size = Vector3(0.3, 1.8047656, 0.3)
 
 [node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1483562765]
 transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 2.7346347e-11, 1.7892696, 0.00062561035)
 material_override = SubResource("StandardMaterial3D_fwmbn")
+use_collision = true
 radius = 0.18066406
 height = 0.2975769
 sides = 3
@@ -386,8 +399,34 @@ sides = 3
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.187561, -0.05609131)
 shape = SubResource("BoxShape3D_ffq1l")
 
-[node name="InteractArea" type="Area3D" parent="." unique_id=1684803830]
+[node name="PageTarget" type="Marker3D" parent="." unique_id=108655092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0623577, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea" unique_id=2006734356]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0015258789, 1.2397461, -0.061523438)
-shape = SubResource("BoxShape3D_iwlwe")
+[node name="PageSpawnPositions" type="Node3D" parent="." unique_id=238646989]
+
+[node name="Page1" type="Marker3D" parent="PageSpawnPositions" unique_id=1814612469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.3127708, -3.5674384)
+
+[node name="Page2" type="Marker3D" parent="PageSpawnPositions" unique_id=1454319319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, -2.364016)
+
+[node name="Page3" type="Marker3D" parent="PageSpawnPositions" unique_id=728057749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, -1.2065504)
+
+[node name="Page4" type="Marker3D" parent="PageSpawnPositions" unique_id=415498743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, -0.06435323)
+
+[node name="Page5" type="Marker3D" parent="PageSpawnPositions" unique_id=1050886889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, 1.1569151)
+
+[node name="Page6" type="Marker3D" parent="PageSpawnPositions" unique_id=287535872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, 2.343234)
+
+[node name="Page7" type="Marker3D" parent="PageSpawnPositions" unique_id=1370951875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.313, 3.7571273)
+
+[node name="CutsceneCamera" type="Camera3D" parent="." unique_id=285731832]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5.0950346, 2.6491911, 0)
+
+[node name="PlayerDestination" type="Marker3D" parent="." unique_id=592578370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.459135, 2.341326, 0)
