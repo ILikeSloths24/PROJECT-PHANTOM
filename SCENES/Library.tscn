@@ -7,25 +7,14 @@
 [ext_resource type="PackedScene" uid="uid://btnuxrvof3vv3" path="res://SCENES/light2.tscn" id="5_d871i"]
 [ext_resource type="PackedScene" uid="uid://cnbqh73qx088l" path="res://SCENES/door.tscn" id="6_lji8q"]
 [ext_resource type="Script" uid="uid://mjrde84q0lo5" path="res://SCENES/omni_light_3d_2.gd" id="6_wti71"]
-[ext_resource type="PackedScene" uid="uid://b2hqjm7ojbm0g" path="res://SCENES/player.tscn" id="7_lji8q"]
 [ext_resource type="PackedScene" uid="uid://fc3v3of7gmig" path="res://SCENES/lecturn.tscn" id="9_axeus"]
 [ext_resource type="PackedScene" uid="uid://dw42h8jfgsf10" path="res://SCENES/book (pickupable).tscn" id="11_nkyoq"]
-[ext_resource type="PackedScene" uid="uid://cvfadi60vbjc3" path="res://SCENES/enemy.tscn" id="12_5bbii"]
 [ext_resource type="PackedScene" uid="uid://ca6is0nhe2ojd" path="res://SCENES/paper.tscn" id="13_cwubm"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lji8q"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wti71"]
 size = Vector3(131.8042, 1, 149.54346)
-
-[sub_resource type="Animation" id="Animation_ybuh6"]
-resource_name = "Cutscene"
-length = 10.0
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_7ypcm"]
-_data = {
-&"Cutscene": SubResource("Animation_ybuh6")
-}
 
 [sub_resource type="Environment" id="Environment_wti71"]
 background_mode = 1
@@ -101,12 +90,6 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.3
 [node name="Node3D2" parent="." unique_id=2010226831 instance=ExtResource("4_d871i")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.367208, 0.42572665, -18.09807)
 
-[node name="You" parent="." unique_id=1390152046 instance=ExtResource("7_lji8q")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.955236, 1.7627106, 2.5494413)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="You" unique_id=207383889]
-libraries/ = SubResource("AnimationLibrary_7ypcm")
-
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1651472733]
 environment = SubResource("Environment_wti71")
 
@@ -150,11 +133,7 @@ spot_angle = 15.534942
 [node name="Node2D" parent="." unique_id=2133434373 instance=ExtResource("11_nkyoq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.021595, 0.6267601, -4.601338)
 
-[node name="Enemy" parent="." unique_id=983604348 instance=ExtResource("12_5bbii")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9237552, 1.897057, -4.889263)
-visible = false
-
-[node name="Node3D6" parent="." unique_id=346867463 instance=ExtResource("9_axeus")]
+[node name="LECTURN" parent="." unique_id=346867463 instance=ExtResource("9_axeus")]
 transform = Transform3D(-0.6946835, 0, 0.7193155, 0, 1, 0, -0.7193155, 0, -0.6946835, -12.479713, 0.6, -7.902406)
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1869081842]
@@ -378,5 +357,11 @@ radius = 1.085
 height = 5.050293
 sides = 20
 
-[node name="Node3D9" parent="." unique_id=1031398962 instance=ExtResource("13_cwubm")]
+[node name="PAGE\\" parent="." unique_id=1031398962 instance=ExtResource("13_cwubm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.748217, 1.7786709, -9.19623)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=768714429]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -11.768172, 7.4669423, -8.9717455)
+spot_range = 24.635
+spot_attenuation = 0.01
+spot_angle = 71.5746
