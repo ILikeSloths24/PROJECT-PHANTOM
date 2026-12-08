@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dyfrsql6gfv5s" path="res://SCENES/player.gd" id="1_85nbx"]
 [ext_resource type="PackedScene" uid="uid://8cuuax8flnbh" path="res://SCENES/torch.tscn" id="2_ai16o"]
+[ext_resource type="Script" uid="uid://c3x4ycpe0xh45" path="res://SCENES/page_counter.gd" id="3_o7tti"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_k0u5k"]
 
@@ -70,3 +71,10 @@ grow_vertical = 2
 text = "+"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="PageCounter" type="Label" parent="CanvasLayer" unique_id=1360073510]
+offset_right = 216.3913
+offset_bottom = 63.0
+theme_override_font_sizes/font_size = 41
+text = "PAGES 0/7"
+script = ExtResource("3_o7tti")

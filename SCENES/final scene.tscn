@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://b2hqjm7ojbm0g" path="res://SCENES/player.tscn" id="5_w0yxg"]
 [ext_resource type="PackedScene" uid="uid://dw42h8jfgsf10" path="res://SCENES/book (pickupable).tscn" id="6_wte7j"]
 [ext_resource type="PackedScene" uid="uid://fc3v3of7gmig" path="res://SCENES/lecturn.tscn" id="7_6px4k"]
-[ext_resource type="PackedScene" uid="uid://cvfadi60vbjc3" path="res://SCENES/enemy.tscn" id="8_c7f4k"]
 [ext_resource type="Texture2D" uid="uid://slspp57rpgu2" path="res://TEXTURES/textures/old_wooden_floor_03_diff_4k.jpg" id="8_ggoek"]
 [ext_resource type="PackedScene" uid="uid://bafjnl54n8ohl" path="res://SCENES/bookshelf.tscn" id="9_5ufte"]
 [ext_resource type="PackedScene" uid="uid://ca6is0nhe2ojd" path="res://SCENES/paper.tscn" id="10_y277x"]
@@ -140,9 +139,6 @@ spot_angle = 15.534942
 
 [node name="Node2D" parent="." unique_id=2133434373 instance=ExtResource("6_wte7j")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.021595, 0.6267601, -4.601338)
-
-[node name="Enemy" parent="." unique_id=983604348 instance=ExtResource("8_c7f4k")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9237552, 1.897057, -4.889263)
 
 [node name="LECTURN" parent="." unique_id=346867463 instance=ExtResource("7_6px4k")]
 transform = Transform3D(-0.6946835, 0, 0.7193155, 0, 1, 0, -0.7193155, 0, -0.6946835, -12.479713, 0.6, -7.902406)

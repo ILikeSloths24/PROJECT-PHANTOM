@@ -19,3 +19,29 @@ texture = ExtResource("1_exds8")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=10392661]
 position = Vector2(576, 324)
+
+[node name="Label" type="Label" parent="." unique_id=1472457380]
+offset_left = 57.0
+offset_top = 22.0
+offset_right = 522.0
+offset_bottom = 574.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "In 1976 this library was purchased
+ by a private company. 
+It had been the heart of the 
+community for 50 years and 
+everyone was devastated it was 
+being shut down. The private investigators
+ know as \"Phantom Industries\" used the
+ library to bridge the gap between reality
+ and fictional stories. Underneath the library 
+is a machine, running for years - The narrative
+ interface. Your were sent here to uncover that
+machine and to figure out what really
+lies beyond that machine. 
+
+ACT II COMING SOON! 
+JOURNEY THROUGH THE NARRATIVE INTERFACE!"
+horizontal_alignment = 1
+vertical_alignment = 1

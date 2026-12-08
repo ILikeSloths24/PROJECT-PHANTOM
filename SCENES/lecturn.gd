@@ -3,12 +3,10 @@ extends Node3D
 signal book_opened
 
 const PAGE_SCENE = preload("res://SCENES/paper.tscn")
-
-@export var pages_collected: int = 7
+@export var new_camera: Camera3D
 @export var enemy: CharacterBody3D
-@export var player_camera: Camera3D
 @export var player: CharacterBody3D
-
+@export var torch: Node3D
 @onready var cutscene_camera: Camera3D = $CutsceneCamera
 @onready var interaction_area: Area3D = $InteractionArea
 @onready var page_positions: Node3D = $PageSpawnPositions
@@ -32,11 +30,11 @@ func _process(_delta):
 		return
 
 	if Input.is_action_just_pressed("Interact"):
-
 		if not sequence_started and not sequence_finished:
-			if pages_collected >= 7:
+			if GameData.pages_collected >= 7:
 				start_page_sequence()
-
+			else:
+				print("You need more pages")
 		elif sequence_finished:
 			open_book()
 
@@ -51,7 +49,8 @@ func _on_body_exited(_body):
 
 func start_page_sequence():
 	sequence_started = true
-
+	if is_instance_valid(torch):
+		torch.visible = false
 	# Disable enemy movement
 	if is_instance_valid(enemy):
 		enemy.set_physics_process(false)
@@ -110,13 +109,11 @@ func start_page_sequence():
 	if is_instance_valid(enemy):
 		enemy.queue_free()
 
-	# Switch back to player camera
-	if is_instance_valid(player_camera):
-		player_camera.make_current()
-
-	# Finish sequence
-	
-		sequence_finished = true
+	if is_instance_valid(new_camera):
+		new_camera.make_current()
+	if is_instance_valid(torch):
+		torch.visible = true
+	sequence_finished = true
 
 	print("The player has been transported!")
 	print("THE BOOK IS COMPLETE")
