@@ -7,6 +7,7 @@ const PAGE_SCENE = preload("res://SCENES/paper.tscn")
 @export var enemy: CharacterBody3D
 @export var player: CharacterBody3D
 @export var torch: Node3D
+@export var lecturn_arrow: Node2D
 @onready var cutscene_camera: Camera3D = $CutsceneCamera
 @onready var interaction_area: Area3D = $InteractionArea
 @onready var page_positions: Node3D = $PageSpawnPositions
@@ -49,6 +50,15 @@ func _on_body_exited(_body):
 
 func start_page_sequence():
 	sequence_started = true
+	if is_instance_valid(player):
+		player.hide_lecturn_arrow()
+	print("PAGE SEQUENCE STARTED")
+
+	if is_instance_valid(player):
+		print("PLAYER FOUND")
+		player.hide_lectern_arrow()
+	else:
+		print("PLAYER NOT FOUND")
 	if is_instance_valid(torch):
 		torch.visible = false
 	# Disable enemy movement
@@ -62,6 +72,7 @@ func start_page_sequence():
 
 	# Immediately transport player
 	if is_instance_valid(player):
+		player.hide_lecturn_arrow()
 		player.global_position = player_destination.global_position
 		player.velocity = Vector3.ZERO
 
@@ -122,5 +133,5 @@ func start_page_sequence():
 
 func open_book():
 	print("Opening the eighth book...")
-
+	get_tree().change_scene_to_file("res://SCENES/THE LAST EDITION UI.tscn")
 	book_opened.emit()

@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://btiuk2kqsqay2"]
 
+[ext_resource type="Script" uid="uid://ciy80053ylhqf" path="res://SCENES/the_last_edition_ui.gd" id="1_1qj2m"]
 [ext_resource type="Texture2D" uid="uid://d30eetmctodp1" path="res://ASSETS/the last edition.png" id="1_exds8"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=849973855]
+script = ExtResource("1_1qj2m")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=2093953247]
 anchors_preset = -1

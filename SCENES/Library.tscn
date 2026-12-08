@@ -94,8 +94,9 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.3
 [node name="Node3D2" parent="." unique_id=2010226831 instance=ExtResource("4_7ypcm")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -8.367208, 0.42572665, -18.09807)
 
-[node name="You" parent="." unique_id=1390152046 instance=ExtResource("5_wvtyq")]
+[node name="You" parent="." unique_id=1390152046 node_paths=PackedStringArray("lecturn") instance=ExtResource("5_wvtyq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.955236, 1.7627106, 2.5494413)
+lecturn = NodePath("../LECTURN")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1651472733]
 environment = SubResource("Environment_wti71")
@@ -143,12 +144,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.021595, 0.6267601, -4.6013
 [node name="Enemy" parent="." unique_id=983604348 instance=ExtResource("8_0hw2u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9237552, 1.897057, -4.889263)
 
-[node name="LECTURN" parent="." unique_id=346867463 node_paths=PackedStringArray("new_camera", "enemy", "player", "torch") instance=ExtResource("9_knsq2")]
+[node name="LECTURN" parent="." unique_id=346867463 node_paths=PackedStringArray("new_camera", "enemy", "player", "torch", "lecturn_arrow") instance=ExtResource("9_knsq2")]
 transform = Transform3D(-0.6946835, 0, 0.7193155, 0, 1, 0, -0.7193155, 0, -0.6946835, -12.479713, 0.6, -7.902406)
 new_camera = NodePath("../You/Head/Camera3D")
 enemy = NodePath("../Enemy")
 player = NodePath("../You")
 torch = NodePath("../You/Head/Torch_light")
+lecturn_arrow = NodePath("../You/CanvasLayer/Node2D/LecturnArrow")
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1869081842]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.36031318, 0)

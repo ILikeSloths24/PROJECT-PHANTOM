@@ -1,12 +1,13 @@
 extends CharacterBody3D
 
+@onready var lecturn_arrow: Polygon2D = $CanvasLayer/ArrowPivot/LecturnArrow
 @onready var wall_ray: RayCast3D = $Head/Camera3D/RayCast3D
 @onready var hold_point: Marker3D = $Head/Camera3D/Marker3D
 @onready var camera: Camera3D = $Head/Camera3D
 @onready var head: Node3D = $Head
 @onready var Torch_light: SpotLight3D = $Head/Torch_light
 @onready var interact_prompt: Label3D = $Head/Camera3D/InteractPrompt
-
+@export var lecturn: Node3D
 @export var mouse_sensitivity: float = 0.003
 
 const CROUCH_SPEED: float = 2
@@ -177,3 +178,32 @@ func update_held_object() -> void:
 func respawn():
 	global_position = spawn_position
 	velocity = Vector3.ZERO
+
+func _process(_delta):
+	if GameData.pages_collected >=7:
+		lecturn_arrow.visible = true
+		update_lecturn_arrow()
+	else:
+		lecturn_arrow.visible = false
+
+func update_lecturn_arrow():
+	if not is_instance_valid(lecturn):
+		return
+	
+	var direction = lecturn.global_position - global_position
+	direction.y = 0
+	
+	var target_angle = atan2(direction.x, direction.z)
+	var player_angle = global_rotation.y
+	
+	lecturn_arrow.rotation = wrapf(
+		target_angle - player_angle,
+		-PI,
+		PI
+	)
+
+func hide_lectern_arrow():
+	print("HIDING ARROW")
+	$CanvasLayer/ArrowPivot.visible = false
+func hide_lecturn_arrow():
+	$CanvasLayer/ArrowPivot.visible = false

@@ -78,3 +78,11 @@ offset_bottom = 63.0
 theme_override_font_sizes/font_size = 41
 text = "PAGES 0/7"
 script = ExtResource("3_o7tti")
+
+[node name="ArrowPivot" type="Node2D" parent="CanvasLayer" unique_id=857995077]
+rotation = 3.1415927
+
+[node name="LecturnArrow" type="Polygon2D" parent="CanvasLayer/ArrowPivot" unique_id=861695822]
+position = Vector2(-578, -51.99995)
+offset = Vector2(-30, 0)
+polygon = PackedVector2Array(-1, -1, 33, -34, 60, -2, 40, -2, 40, 48, 24, 48, 26, -3)
