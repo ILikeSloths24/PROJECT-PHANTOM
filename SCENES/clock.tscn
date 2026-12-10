@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ccnydulxqvffu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b3xcj"]
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b7cfi"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="Node3D" type="Node3D" unique_id=830272147]
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1541767650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9668579, 0)
+use_collision = true
+height = 0.06628418
+sides = 20
+material = SubResource("StandardMaterial3D_b3xcj")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=973727439]
+transform = Transform3D(0.059613407, 0, 0, 0, 1, 0, 0, 0, 0.47211605, 0, -0.91626906, -0.22992688)
+material_override = SubResource("StandardMaterial3D_b7cfi")
+use_collision = true
+size = Vector3(1, 0.008056641, 1)
+material = SubResource("StandardMaterial3D_b3xcj")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=10495613]
+transform = Transform3D(0.047099367, 0, -0.2894088, 0, 1, 0, 0.036543228, 0, 0.37300944, 0.05595213, -0.91626906, -0.0781241)
+material_override = SubResource("StandardMaterial3D_b7cfi")
+use_collision = true
+size = Vector3(1, 0.008056641, 0.49072266)
+material = SubResource("StandardMaterial3D_b3xcj")

@@ -41,7 +41,24 @@ being shut down. The private investigators
 is a machine, running for years - The narrative
  interface. Your were sent here to uncover that
 machine and to figure out what really
-lies beyond that machine. 
+lies beyond that machine.  You will
+return here in the near but distant future to 
+visit these worlds and to finally reveal what
+lies beyond our universe "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=164360071]
+offset_left = 616.0
+offset_top = 20.0
+offset_right = 1081.0
+offset_bottom = 572.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "YOU BEAT ACT I
+
+Thanks for playing my game and 
+I hope you enjoyed it!
 
 ACT II COMING SOON! 
 JOURNEY THROUGH THE NARRATIVE INTERFACE!"
