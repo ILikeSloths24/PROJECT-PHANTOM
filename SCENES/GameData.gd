@@ -13,3 +13,4 @@ func collect_page():
 
 func reset_pages():
 	pages_collected = 0
+	
