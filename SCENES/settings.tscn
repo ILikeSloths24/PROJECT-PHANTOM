@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bfkjrwlm5qym3"]
+
+[ext_resource type="Script" uid="uid://hi6pn66p6fvn" path="res://SCENES/settings.gd" id="1_osguu"]
+
+[node name="Settings" type="Control" unique_id=832712114]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_osguu")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=584120344]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1391834957]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "SETTINGS"
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=338913713]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Master volume"
+
+[node name="Volume Slider" type="HSlider" parent="VBoxContainer" unique_id=1983947403]
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="Label3" type="Label" parent="VBoxContainer" unique_id=1892360250]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Mouse sensitivity"
+horizontal_alignment = 1
+
+[node name="Sensitivity Slider" type="HSlider" parent="VBoxContainer" unique_id=2012170857]
+layout_mode = 2
+min_value = 0.001
+max_value = 0.01
+step = 0.001
+value = 0.003
+
+[node name="BackButton" type="Button" parent="VBoxContainer" unique_id=1951371727]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "<-"

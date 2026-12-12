@@ -10,6 +10,7 @@ extends CharacterBody3D
 @export var lecturn: Node3D
 @export var mouse_sensitivity: float = 0.003
 
+
 const CROUCH_SPEED: float = 2
 const WALK_SPEED: float = 4.5
 const SPRINT_SPEED: float = 7.0
@@ -24,7 +25,7 @@ var spawn_position = Vector3(-11.955, 1.763, 2.549)
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
-
+	
 
 func handle_crouch() -> void:
 	if Input.is_action_pressed("Crouch"):
@@ -75,9 +76,9 @@ func _input(event: InputEvent) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		rotate_y(-event.relative.x * mouse_sensitivity)
-		head.rotate_x(-event.relative.y * mouse_sensitivity)
-
+		rotate_y(-event.relative.x * GameData.mouse_sensitivity)
+		head.rotate_x(-event.relative.y * GameData.mouse_sensitivity)
+		print("PLAYER: ", GameData.mouse_sensitivity)
 	if event.is_action_pressed("Interact"):
 		if held_object == null:
 			pick_up_object()

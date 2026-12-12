@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://bafjnl54n8ohl" path="res://SCENES/bookshelf.tscn" id="11_c2x6j"]
 [ext_resource type="PackedScene" uid="uid://bwosyuoywa0kt" path="res://SCENES/findable page.tscn" id="14_7ypcm"]
 [ext_resource type="PackedScene" uid="uid://ccnydulxqvffu" path="res://SCENES/clock.tscn" id="14_ybuh6"]
+[ext_resource type="Script" uid="uid://duyfbmi3bh8dh" path="res://SCENES/animation.gd" id="15_7ypcm"]
 [ext_resource type="Script" uid="uid://cblqr50m0xp0t" path="res://SCENES/panel.gd" id="16_wvtyq"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lji8q"]
@@ -55,6 +56,67 @@ uv1_triplanar = true
 [sub_resource type="BoxMesh" id="BoxMesh_cwubm"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ybuh6"]
+
+[sub_resource type="Animation" id="Animation_wvtyq"]
+length = 30.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/Cutscene camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-13.6025505, 5.3667126, -21.245113)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Animation/Cutscene camera:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -2.3459668, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_kiiox"]
+resource_name = "intro cutscene"
+length = 30.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Animation/Cutscene camera:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 15.166667, 30),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-13.6025505, 5.3667126, -21.245113), Vector3(-9.069881, 3.4191236, -5.319968), Vector3(15.205568, 3.310831, 44.18347)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Animation/Cutscene camera:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 15.166667, 30),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -2.3459668, 0), Vector3(0, 0.79414225, 0), Vector3(0, -1.9444189, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d2lwy"]
+_data = {
+&"RESET": SubResource("Animation_wvtyq"),
+&"intro cutscene": SubResource("Animation_kiiox")
+}
 
 [node name="Node3D" type="Node3D" unique_id=1949580880]
 script = ExtResource("1_ybuh6")
@@ -663,7 +725,6 @@ transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -15.
 transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -15.056693, 6.2173815, 60.270626)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1159207732]
-visible = false
 
 [node name="Panel" type="Panel" parent="CanvasLayer" unique_id=1601812107]
 anchors_preset = 12
@@ -686,5 +747,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 autowrap_mode = 2
+
+[node name="Animation" type="AnimationPlayer" parent="." unique_id=1843319676]
+libraries/ = SubResource("AnimationLibrary_d2lwy")
+script = ExtResource("15_7ypcm")
+
+[node name="Cutscene camera" type="Camera3D" parent="Animation" unique_id=417849988]
+transform = Transform3D(-0.6998378, 0, -0.71430165, 0, 1, 0, 0.71430165, 0, -0.6998378, -13.6025505, 5.3667126, -21.245113)
 
 [editable path="You"]

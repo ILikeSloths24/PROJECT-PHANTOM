@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="PROJECT PHANTOM"
-run/main_scene="uid://bisvrxwd83a8q"
+run/main_scene="uid://fmv8nh6vuxiq"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
